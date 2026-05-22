@@ -1,0 +1,6 @@
+{
+  "name": "Chat AI",
+  "description": "An AI Chatbot using OpenRouter",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
